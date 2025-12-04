@@ -1,0 +1,13 @@
+tensorflow
+numpy
+pandas
+opencv-python
+scikit-learn
+matplotlib
+
+streamlit
+
+fastapi
+uvicorn[standard]
+python-multipart
+Pillow
